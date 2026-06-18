@@ -2,6 +2,13 @@
 
 Un repositorio de práctica para aprender el flujo de Pull Requests en GitHub.
 
+## Primeros pasos
+
+```bash
+git clone https://github.com/uncafeconsandra-beep/mi-primer-pr.git
+cd mi-primer-pr
+```
+
 ## Cómo contribuir
 
 1. Haz un fork del repositorio
